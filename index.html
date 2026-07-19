@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>モドル サポート</title>
+<style>
+  :root { --accent: #00bfff; --accent-dark: #008ccc; --text: #16323e; --muted: #5f7f92; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Hiragino Sans", sans-serif; color: var(--text);
+         background: #f4f9fc; line-height: 1.8; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 40px 20px 80px; }
+  header { text-align: center; padding: 24px 0 32px; }
+  .logo { width: 72px; height: 72px; border-radius: 18px; background: var(--accent);
+          display: inline-flex; align-items: center; justify-content: center;
+          color: #fff; font-size: 36px; font-weight: 700; margin-bottom: 12px; }
+  h1 { font-size: 26px; }
+  .tagline { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  section { background: #fff; border-radius: 16px; padding: 24px;
+            margin-top: 20px; box-shadow: 0 2px 10px rgba(0,120,180,0.08); }
+  h2 { font-size: 18px; color: var(--accent-dark); margin-bottom: 12px; }
+  details { border-top: 1px solid #e4eef4; padding: 10px 0; }
+  details:first-of-type { border-top: none; }
+  summary { font-weight: 600; cursor: pointer; font-size: 15px; }
+  details p { color: var(--muted); font-size: 14px; padding: 8px 0 4px 16px; }
+  .contact { text-align: center; }
+  .contact a { display: inline-block; background: var(--accent); color: #fff;
+               text-decoration: none; font-weight: 600; padding: 12px 28px;
+               border-radius: 999px; margin-top: 8px; }
+  .note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+  footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 32px; }
+  footer a { color: var(--accent-dark); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">↩</div>
+    <h1>モドル サポート</h1>
+    <p class="tagline">開いた瞬間、現実に戻すアプリ</p>
+  </header>
+
+  <section>
+    <h2>よくある質問</h2>
+    <details>
+      <summary>アプリのブロックが効きません</summary>
+      <p>モドルはAppleのスクリーンタイム機能を使用します。初回起動時に「スクリーンタイムへのアクセス」を許可してください。許可し忘れた場合は、モドルの設定タブから再度許可できます。</p>
+    </details>
+    <details>
+      <summary>ブロックを一時的に解除したい</summary>
+      <p>ブロック画面で「広告を見て開放」を選ぶと、3〜10分だけ一時的に使えます。開放時間はモドルの設定タブで変更できます。</p>
+    </details>
+    <details>
+      <summary>緊急時にブロックを解除できますか?</summary>
+      <p>はい。ブロック画面のSOSボタンから、どんなロック中でも必ず緊急解除できます。また、気象庁の緊急情報(地震など)を検知した場合は自動で解除されます。</p>
+    </details>
+    <details>
+      <summary>タスクの玉が表示されません</summary>
+      <p>ホーム画面右下の+ボタンからタスクを追加してください。追加したタスクが色付きの玉になって画面に積み上がります。玉をタップすると完了です。</p>
+    </details>
+    <details>
+      <summary>「取り戻した時間」とは何ですか?</summary>
+      <p>ブロック画面で「現実に戻る」を選ぶたびに、SNSの平均的な利用時間(1回15分)を「取り戻した時間」として記録しています。</p>
+    </details>
+    <details>
+      <summary>データはどこに保存されますか?</summary>
+      <p>タスクや目標などのデータはすべてお使いの端末内に保存されます。外部サーバーへの送信はありません。詳しくは<a href="./privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+    </details>
+  </section>
+
+  <section class="contact">
+    <h2>お問い合わせ</h2>
+    <p>不具合のご報告・ご要望はメールでお気軽にどうぞ。</p>
+    <a href="mailto:youringchi@gmail.com">youringchi@gmail.com</a>
+    <p class="note">通常2〜3営業日以内に返信いたします。</p>
+  </section>
+
+  <footer>
+    <p><a href="./privacy.html">プライバシーポリシー</a></p>
+    <p>© 2026 Modoru</p>
+  </footer>
+</div>
+</body>
+</html>
